@@ -25,3 +25,5 @@ Rplots.pdf
 .positai
 AGENTS.md
 .claude/settings.local.json
+
+!*.gitkeep
