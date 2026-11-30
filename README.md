@@ -1,6 +1,14 @@
 # RISE-SI
 Repository for files for a project applying surrogate index methods prior to using nonparametric surrogate evaluation approaches on transcriptomic data.
 
+## Setup
+The folders `data-raw/`, `data/` and `output/` are not in the repository (see `.gitignore`). After cloning, open
+`RISE-SI.Rproj` in RStudio and create them by running:
+
+```r
+source("setup.R")
+```
+
 ## Data
 The data are not in the repository due to data protection. Put the raw files in the folder `data-raw/`:
 
